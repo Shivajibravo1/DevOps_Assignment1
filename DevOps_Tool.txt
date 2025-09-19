@@ -1,0 +1,109 @@
+List of popular DevOps tools you can reference:
+
+1. Source Code Management (SCM)
+
+Git (GitHub, GitLab, Bitbucket)
+
+Subversion (SVN)
+
+2. Continuous Integration / Continuous Delivery (CI/CD)
+
+Jenkins
+
+GitLab CI/CD
+
+GitHub Actions
+
+CircleCI
+
+Travis CI
+
+Azure DevOps Pipelines
+
+Bamboo
+
+3. Configuration Management
+
+Ansible
+
+Puppet
+
+Chef
+
+SaltStack
+
+4. Containerization & Orchestration
+
+Docker
+
+Podman
+
+Kubernetes (K8s)
+
+OpenShift
+
+Docker Swarm
+
+Nomad
+
+5. Infrastructure as Code (IaC)
+
+Terraform
+
+AWS CloudFormation
+
+Pulumi
+
+Crossplane
+
+6. Monitoring & Logging
+
+Prometheus
+
+Grafana
+
+ELK Stack (Elasticsearch, Logstash, Kibana)
+
+Splunk
+
+Datadog
+
+New Relic
+
+Nagios
+
+Zabbix
+
+7. Collaboration & Issue Tracking
+
+Jira
+
+Confluence
+
+Trello
+
+Slack / Microsoft Teams
+
+8. Security & Compliance (DevSecOps)
+
+SonarQube
+
+Snyk
+
+Aqua Security
+
+HashiCorp Vault
+
+Checkmarx
+
+Qualys
+
+9. Artifact Repositories
+
+Nexus Repository
+
+JFrog Artifactory
+
+Harbor
+
+AWS CodeArtifact
